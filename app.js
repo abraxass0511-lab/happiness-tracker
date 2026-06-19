@@ -194,8 +194,7 @@ async function refreshHome() {
     $(`checkQ${i}`).textContent = vals[i].question;
     const pill = $(`coreVal${i}`);
     if (pill) {
-      pill.querySelector('.cv-icon').textContent = vals[i].icon;
-      pill.querySelector('.cv-name').textContent = vals[i].name;
+      pill.querySelector('.cv-text').textContent = vals[i].question;
     }
   }
 

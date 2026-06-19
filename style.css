@@ -311,22 +311,35 @@ body {
    CORE VALUES BAR
    ════════════════════════════ */
 .core-values-bar {
-  display: flex; justify-content: center; gap: 10px;
-  padding: 12px 0 4px;
+  padding: 16px 0 4px;
   animation: fadeIn 0.4s var(--ease) both 0.2s;
 }
 
-.core-value-pill {
-  display: flex; align-items: center; gap: 6px;
-  padding: 8px 16px;
+.cv-title {
+  font-size: 0.78rem; font-weight: 600;
+  color: var(--text3); text-align: center;
+  margin-bottom: 10px; letter-spacing: 0.02em;
+}
+
+.cv-list { display: flex; flex-direction: column; gap: 6px; }
+
+.cv-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 16px;
   background: var(--bg);
   border: 1px solid var(--border);
-  border-radius: var(--r-full);
+  border-radius: var(--r-card);
   box-shadow: var(--shadow-sm);
 }
 
-.cv-icon { font-size: 1rem; }
-.cv-name { font-size: 0.78rem; font-weight: 700; color: var(--text); }
+.cv-num {
+  display: flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px; flex-shrink: 0;
+  background: var(--text); color: var(--bg);
+  border-radius: 50%; font-size: 0.7rem; font-weight: 700;
+}
+
+.cv-text { font-size: 0.85rem; font-weight: 500; color: var(--text); }
 
 /* ════════════════════════════
    CALENDAR
