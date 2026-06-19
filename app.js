@@ -223,6 +223,7 @@ function showDoneState(score) {
   el.heroSection.classList.add('hidden');
   el.checkSection.classList.add('hidden');
   el.doneSection.classList.remove('hidden');
+  el.doneSection.querySelector('.done-character').classList.add('hidden');
   el.calendarSection.classList.remove('hidden');
   el.coreValuesBar.classList.remove('hidden');
   el.doneMessage.textContent = DONE_MESSAGES[score] || DONE_MESSAGES[0];
@@ -302,11 +303,6 @@ function renderCalendar() {
   el.calendarGrid.querySelectorAll('.has-log').forEach(cell => {
     cell.addEventListener('click', () => openDayDetail(cell.dataset.date));
   });
-
-  let count = 0;
-  const prefix = `${y}-${String(m+1).padStart(2,'0')}`;
-  Object.keys(logsCache).forEach(k => { if (k.startsWith(prefix) && logsCache[k].score === 3) count++; });
-  el.gratefulDays.textContent = count;
 }
 
 async function openDayDetail(dateKey) {
