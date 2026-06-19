@@ -308,10 +308,31 @@ body {
 .recheck-btn:hover { color: var(--text2); }
 
 /* ════════════════════════════
+   CORE VALUES BAR
+   ════════════════════════════ */
+.core-values-bar {
+  display: flex; justify-content: center; gap: 10px;
+  padding: 12px 0 4px;
+  animation: fadeIn 0.4s var(--ease) both 0.2s;
+}
+
+.core-value-pill {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 16px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  box-shadow: var(--shadow-sm);
+}
+
+.cv-icon { font-size: 1rem; }
+.cv-name { font-size: 0.78rem; font-weight: 700; color: var(--text); }
+
+/* ════════════════════════════
    CALENDAR
    ════════════════════════════ */
 .calendar-section {
-  margin-top: 24px; margin-bottom: 20px;
+  margin-top: 16px; margin-bottom: 20px;
 }
 
 .month-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 0 4px; }

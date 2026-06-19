@@ -52,11 +52,11 @@ const el = {
   heroSection: $('heroSection'),
   heroBaby: $('heroBaby'), todayDate: $('todayDate'),
   checkSection: $('checkSection'), doneSection: $('doneSection'),
-  calendarSection: $('calendarSection'),
+  calendarSection: $('calendarSection'), coreValuesBar: $('coreValuesBar'),
   doneMessage: $('doneMessage'), recheckBtn: $('recheckBtn'),
   submitBtn: $('submitBtn'), gratitudeInput: $('gratitudeInput'),
   calendarGrid: $('calendarGrid'), currentMonth: $('currentMonth'),
-  prevMonth: $('prevMonth'), nextMonth: $('nextMonth'), gratefulDays: $('gratefulDays'),
+  prevMonth: $('prevMonth'), nextMonth: $('nextMonth'),
   dayOverlay: $('dayOverlay'), dayCloseBtn: $('dayCloseBtn'),
   dayEmoji: $('dayEmoji'), dayDate: $('dayDate'), dayBadge: $('dayBadge'),
   dayChecks: $('dayChecks'), dayNote: $('dayNote'), dayNoteText: $('dayNoteText'),
@@ -192,6 +192,11 @@ async function refreshHome() {
   for (let i = 0; i < 3; i++) {
     $(`checkIcon${i}`).textContent = vals[i].icon;
     $(`checkQ${i}`).textContent = vals[i].question;
+    const pill = $(`coreVal${i}`);
+    if (pill) {
+      pill.querySelector('.cv-icon').textContent = vals[i].icon;
+      pill.querySelector('.cv-name').textContent = vals[i].name;
+    }
   }
 
   const t = logsCache[todayKey()];
@@ -210,6 +215,7 @@ function showCheckState() {
   el.checkSection.classList.remove('hidden');
   el.doneSection.classList.add('hidden');
   el.calendarSection.classList.add('hidden');
+  el.coreValuesBar.classList.add('hidden');
   el.gratitudeInput.value = '';
   for (let i = 0; i < 3; i++) $(`checkItem${i}`).classList.remove('checked');
 }
@@ -219,6 +225,7 @@ function showDoneState(score) {
   el.checkSection.classList.add('hidden');
   el.doneSection.classList.remove('hidden');
   el.calendarSection.classList.remove('hidden');
+  el.coreValuesBar.classList.remove('hidden');
   el.doneMessage.textContent = DONE_MESSAGES[score] || DONE_MESSAGES[0];
 }
 
