@@ -1,0 +1,21 @@
+{
+  "name": "나의 진짜 행복 측정기",
+  "short_name": "행복측정기",
+  "description": "매일 밤 나만의 본질적인 가치를 체크하여 뇌의 행복 기준점을 내 삶으로 가져오는 데일리 트래킹 웹앱",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FDFBF7",
+  "theme_color": "#E8F5E9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
